@@ -10,3 +10,8 @@ You can run the jar by going there and calling java `-cp scatt.jar Scatt`
 `gradle check` runs checkstyle.  The checkstyle.xml should be in `<project-root>/config/`  When checkstyle fails, a report is generated and stored in `<project-root>/build/reports/checkstyle/`
 
 All the magic happens in the build.gradle file in the project root.  I added one line there to enable checkstyle in gradle, and another to allow us to use org.json.* for parsing.  It really feels like magic.
+
+There is now a Gradle eclipse plugin.  http://www.vogella.com/tutorials/EclipseGradle/article.html
+
+### For future reference
+If you have gradle installed, you can initiate a gradle project with `gradle init --type java-application`. Or you can set the type to `java-library` if that is more appropriate. That will set up a directory structure, a `build.gradle` file, and even a dummy class and dummy test class. It doesn't auto generate a `.gitignore`, so google "Gradle Java gitignore" and follow the advice before committing a bunch of stuff you don't really want git tracking.
