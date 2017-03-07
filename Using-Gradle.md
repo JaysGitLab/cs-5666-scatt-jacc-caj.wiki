@@ -1,6 +1,6 @@
 Using gradle
 
-When you clone our git repo, if you are in a branch that is a gradle project, you will have a file called `gradlew` and another called `gradlew.bat`.  I'm pretty sure that if you execute either of those, all the gradle stuff you need will be downloaded, if gradle is not already installed on your system.  It looks like if you don't have gradle installed, then instead of using the `gradle` command described below, you need to call `gradlew`.  So, instead of `gradle test` call `./gradlew test`, if you are in the directory that contains `.gradlew`.  Otherwise call `<project-root>/gradlew test`.  Or just add `gradlew` to your path.
+When you clone our git repo, if you are in a branch that is a gradle project (try the `json` branch as of 3/7/17 1:00pm), you will have a file called `gradlew` and another called `gradlew.bat`.  I'm pretty sure that if you execute either of those, all the gradle stuff you need will be downloaded, if gradle is not already installed on your system.  It looks like if you don't have gradle installed, then instead of using the `gradle` command described below, you need to call `gradlew`.  So, instead of `gradle test` call `./gradlew test`, if you are in the directory that contains `.gradlew`.  Otherwise call `<project-root>/gradlew test`.  Or just add `gradlew` to your path.
 
 Run `gradle test` to test.  It won’t mention the tests unless one fails.  If one fails, it will tell you which one, and also tell you how to get more information.
 
